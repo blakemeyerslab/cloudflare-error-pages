@@ -1,2 +1,2 @@
-# cloudflare-error-pages
-Custom error messages that can be used by Clouldflare
+# Our websites will be unavailable during the week of December 7 for scheduled maintenance. 
+# We apologize for any inconvenience.
